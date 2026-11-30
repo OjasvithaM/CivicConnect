@@ -1,0 +1,10 @@
+{
+  "name": "AI CivicSense - Community Issue Intelligence & Civic Memory Platform",
+  "description": "An Explainable AI-Powered Community Issue Intelligence, Verified Resolution and Civic Memory Platform with location history, recurrence analysis, and role-based workflows.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
